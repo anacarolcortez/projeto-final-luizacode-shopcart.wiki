@@ -1,1 +1,1 @@
-Welcome to the projeto-final-luizacode-shopcart wiki!
+Wiki do Projeto Final da Luiza Code 5ª edição, em que desenvolvemos microsserviços para carrinho de compras de um e-commerce. As APIs foram criadas com Python, FastAPI, MongoDB, Motor Ayncio e Uvicorn, com deploy no Heroku.
